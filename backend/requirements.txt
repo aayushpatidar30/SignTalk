@@ -1,0 +1,11 @@
+tensorflow
+opencv-python
+mediapipe
+flask
+fastapi
+uvicorn
+numpy
+pandas
+websockets
+flask-cors
+Pillow
